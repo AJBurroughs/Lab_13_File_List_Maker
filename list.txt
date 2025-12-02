@@ -1,0 +1,8 @@
+FirstName    Lastname       Age     Sex     Married
+ Sidney      Prescott       46     Female     Yes
+  Gale       Weathers       50    Female      No
+ Randy        Meeks         19     Male       No
+ Billy      Loomis        17         Male     No
+  Dewey       Riley         51     Male       No
+Stu     Mocker     17      Male     No
+ Ghost        Face           ?     Both     Sometimes
